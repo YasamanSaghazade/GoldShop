@@ -1,0 +1,107 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="230" y1="250" x2="380" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFF0C8"/>
+      <stop offset="0.35" stop-color="#EDBE6E"/>
+      <stop offset="0.7" stop-color="#C58E3C"/>
+      <stop offset="1" stop-color="#8C5F20"/>
+    </linearGradient>
+    <linearGradient id="goldDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7C531A"/>
+      <stop offset="1" stop-color="#D9A24E"/>
+    </linearGradient>
+    <radialGradient id="disc" cx="310" cy="280" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5A3F17"/>
+      <stop offset="0.7" stop-color="#2A1E0D"/>
+      <stop offset="1" stop-color="#17110A"/>
+    </radialGradient>
+    <radialGradient id="flare" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="0" stdDeviation="9" flood-color="#F5C57A" flood-opacity="0.75"/>
+    </filter>
+    <path id="star" d="M0-1 .16-.16 1 0 .16.16 0 1-.16.16-1 0-.16-.16Z"/>
+  </defs>
+
+  <!-- background disc & rings -->
+  <circle cx="310" cy="290" r="235" fill="url(#disc)"/>
+  <circle cx="310" cy="290" r="235" stroke="#E9B867" stroke-width="1.5" opacity="0.55"/>
+  <circle cx="310" cy="290" r="268" stroke="#E9B867" stroke-width="1.2" stroke-dasharray="2 10" opacity="0.5"/>
+  <path d="M60 330A268 268 0 0 0 160 520" stroke="#F5C57A" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- line-art woman (symbolic) -->
+  <g stroke="#F4ECDC" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- face profile -->
+    <path d="M345 142C358 165 362 195 372 215L392 245Q395 253 382 256Q379 263 386 269Q380 275 386 281Q377 290 380 303Q383 323 360 333C345 346 336 352 335 372"/>
+    <!-- brow, eye, lashes -->
+    <path d="M338 192Q355 183 372 193" stroke-width="3"/>
+    <path d="M344 207Q357 215 370 207" stroke-width="3"/>
+    <path d="M370 207L378 203" stroke-width="2.5"/>
+    <!-- ear -->
+    <path d="M302 214C282 211 278 250 298 257" stroke-width="3"/>
+    <!-- hair -->
+    <path d="M345 142C335 95 265 78 215 118C188 142 192 192 222 207"/>
+    <path d="M340 162C332 118 275 100 238 128"/>
+    <path d="M334 180C326 140 288 120 258 140"/>
+    <path d="M216 205C236 250 262 272 268 335"/>
+    <!-- bun -->
+    <path d="M208 160C214 133 256 128 263 160C270 192 224 202 214 178C207 160 240 152 246 168" stroke-width="3.2"/>
+    <!-- neck & shoulders -->
+    <path d="M268 335C266 392 250 442 202 482C170 503 130 522 100 565"/>
+    <path d="M335 372C332 400 338 422 352 442C402 472 470 492 522 565"/>
+  </g>
+
+  <!-- hair pin -->
+  <g filter="url(#glow)">
+    <rect x="195" y="146" width="96" height="6" rx="3" fill="url(#gold)" transform="rotate(-18 243 149)"/>
+    <circle cx="285" cy="124" r="7" fill="url(#gold)"/>
+    <circle cx="285" cy="124" r="3" fill="#FFFFFF"/>
+  </g>
+
+  <!-- earring -->
+  <g filter="url(#glow)">
+    <circle cx="297" cy="263" r="6" stroke="url(#gold)" stroke-width="3.5"/>
+    <path d="M297 269V278" stroke="url(#gold)" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="297" cy="294" r="17" fill="url(#gold)"/>
+    <path d="M297 311C297 311 279 342 279 354A18 18 0 0 0 315 354C315 342 297 311 297 311Z" fill="url(#gold)"/>
+  </g>
+  <circle cx="297" cy="294" r="17" stroke="#FFF1CC" stroke-width="1.5" opacity="0.8"/>
+  <circle cx="297" cy="294" r="9" stroke="#7C531A" stroke-width="2" opacity="0.6"/>
+  <path d="M297 325C297 325 289 342 289 352A8 8 0 0 0 305 352C305 342 297 325 297 325Z" fill="url(#goldDeep)"/>
+  <circle cx="297" cy="354" r="5" fill="#FFFFFF"/>
+  <circle cx="291" cy="288" r="10" fill="url(#flare)"/>
+
+  <!-- layered necklaces -->
+  <g filter="url(#glow)">
+    <path d="M263 385Q299 420 335 387" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M258 415Q300 475 345 425" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M252 440Q300 545 355 450" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M301 452C301 452 289 468 289 475A12 12 0 0 0 313 475C313 468 301 452 301 452Z" fill="url(#gold)"/>
+    <circle cx="302" cy="516" r="22" fill="url(#gold)"/>
+  </g>
+  <g stroke="#6E4814" stroke-width="2.5" stroke-dasharray="6 5" opacity="0.5">
+    <path d="M263 385Q299 420 335 387"/>
+    <path d="M258 415Q300 475 345 425"/>
+    <path d="M252 440Q300 545 355 450"/>
+  </g>
+  <circle cx="302" cy="516" r="22" stroke="#FFF1CC" stroke-width="2" opacity="0.85"/>
+  <circle cx="302" cy="516" r="14" stroke="#7C531A" stroke-width="2" opacity="0.6"/>
+  <circle cx="302" cy="516" r="7" fill="#FFFFFF"/>
+  <circle cx="301" cy="478" r="4" fill="#FFFFFF"/>
+  <circle cx="294" cy="509" r="11" fill="url(#flare)"/>
+
+  <!-- sparkles -->
+  <g fill="#FFF6DC">
+    <use href="#star" transform="translate(291 288) scale(18)" fill="#FFFFFF"/>
+    <use href="#star" transform="translate(294 509) scale(15)" fill="#FFFFFF"/>
+    <use href="#star" transform="translate(470 150) scale(18)" opacity="0.9"/>
+    <use href="#star" transform="translate(130 220) scale(12)" opacity="0.8"/>
+    <use href="#star" transform="translate(520 380) scale(10)" opacity="0.7"/>
+    <use href="#star" transform="translate(75 450) scale(9)" opacity="0.6"/>
+  </g>
+</svg>
